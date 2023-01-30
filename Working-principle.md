@@ -15,15 +15,15 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 
 1. Connect the nitrogen supply to the metal frame with the manual valves by using the tubes. Choose the connection type according to the supply you are using. The supply should provide nitrogen for the 50 LPM and for one of the 10 LPM valves by using a T-piece. 
 
-2. Connect the 50 LPM valve to the electrical valve while the 10 LPM valve goes straight up to the cooling Box. It will be used for drying and heating up the DUT. Do not connect it to the gas distributor in the cooling box. This one is reserved for the cold nitrogen. Use the cable entry for the connection.
+2. Connect the 50 LPM valve to the electrical valve while the 10 LPM valve goes straight up to the cooling Box. It will be used for drying and heating up the DUT. Do not connect it to the gas distributor in the cooling box! This one is reserved for the cold nitrogen. Use the cable entry for the connection.
 
 3. Connect the electrical valve to the entrance of the cooling reservoir (ice box). The entrance is the tube without the insulation coating.
 
-4. Connect the exit of the cooling reservoir to the gas distributor. Use the main entrance to the cooling box.
+4. Connect the exit of the cooling reservoir (tube with insulation coating) to the gas distributor. Use the main entrance to the cooling box.
 
-5. Take the PCB which is used for the cooling and plug in the SHT- and NTC-sensor. Your Arduino nano has to be flashed with the [firmware](https://github.com/SiLab-Bonn/n2_cooling/tree/master/firmware)
+5. Take the PCB which is used for the cooling and plug in the SHT- and NTC-sensor. Your Arduino nano has to be flashed with the [firmware](https://github.com/SiLab-Bonn/n2_cooling/tree/master/firmware).
 
-Now the connections for the nitrogen are done. In the last part you have to connect   
+6. Connect the Arduino and the electical valve to your PC via USB. Make sure that the Arduino uses port0 and the electrical valve port1. If this is not possible you can change the used USB ports in [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py)   
   
 # **Starting the cooling**
 # **Further advices**
