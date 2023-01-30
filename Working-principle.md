@@ -21,7 +21,9 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 
 4. Connect the exit of the cooling reservoir to the gas distributor. Use the main entrance to the cooling box.
 
-5.   
+5. Take the PCB which is used for the cooling and plug in the SHT- and NTC-sensor. Your Arduino nano has to be flashed with the [firmware](https://github.com/SiLab-Bonn/n2_cooling/tree/master/firmware)
+
+Now the connections for the nitrogen are done. In the last part you have to connect   
   
 # **Starting the cooling**
 # **Further advices**
