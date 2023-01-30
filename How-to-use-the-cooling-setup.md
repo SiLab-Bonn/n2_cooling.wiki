@@ -10,7 +10,7 @@ The current temperature and humidity in the DUT box as well as the temperature o
 
 
 
-# **Setup**
+# **Hardware**
 In the beginning the cooling setup has to be assembled. There are four main components that have to be connected through the following steps:
 
 1. Connect the nitrogen supply to the metal frame with the manual valves by using the tubes. Choose the connection type according to the supply you are using. The supply should provide nitrogen for the 50 LPM and for one of the 10 LPM valves by using a T-piece. 
@@ -23,9 +23,13 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 
 5. Take the PCB which is used for the cooling and plug in the SHT- and NTC-sensor. Your Arduino nano has to be flashed with the [firmware](https://github.com/SiLab-Bonn/n2_cooling/tree/master/firmware).
 
-6. Connect the Arduino and the electical valve to your PC via USB. Make sure that the Arduino uses port0 and the electrical valve port1. If this is not possible you can change the used USB ports in [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py)   
-  
+6. Connect the Arduino and the electical valve to your PC via USB. Make sure that the Arduino uses port0 and the electrical valve port1. If this is not possible you can change the used USB ports in [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py).   
+
+# **Software**
+
+
 # **Starting the cooling**
+
 # **Further advices**
 
 
