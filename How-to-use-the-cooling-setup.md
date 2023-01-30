@@ -25,11 +25,14 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 
 6. Connect the Arduino and the electical valve to your PC via USB. Make sure that the Arduino uses port 0 and the electrical valve port 1. If this is not possible you can change the used USB ports in [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py).   
 
+# **Sealing the cooling box and placing the sensors**
+Before sealing the cooling box you have to mount your DUT on the frame inside the cooling box. The SHT sensor should be fixed next to it in a position where the nitrogen can circulate. For observing the temperatur in the cooling reservoir the NTC sensor has to be put over the ice layer. Usually 8-10 hands full of dry ice last up to 10 hours./ 
+It is important to seal the cooling box properly. 
 # **Software**
 
 
 # **Starting the cooling**
-
+After the software is installed properly you can start the online monitor with `start_online_monitor.yaml` to have the cooling process visualized. For starting the cooling you have to start [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py). Then you will be asked about your desired target temperature
 # **Further advices**
 
 
