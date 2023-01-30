@@ -11,5 +11,7 @@ The current temperature and humidity in the DUT box as well as the temperature o
 
 
 # **Setup**
+# **Starting the setup**
+# **Further advices**
 
 
