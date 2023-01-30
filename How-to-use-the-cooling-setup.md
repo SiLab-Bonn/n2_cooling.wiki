@@ -42,7 +42,7 @@ After the software is installed properly you can start the online monitor with `
 To restart the cooling or to type in a new target temperature you have to restart the programm.
 
 # **Stopping the cooling**
-you can stop the cooling by setting a high target temperature. You can also power the electrical valve off. To avoid short circuits you have to open the 10 LPM valve for drying the cooling box while the cooling stopped. This will also help to heat the DUT up faster.  
+you can stop the cooling by setting a high target temperature. You can also power the electrical valve off or close the 50 LPM valve. To avoid short circuits you have to open the 10 LPM valve for drying the cooling box while the cooling stopped. This will also help to heat the DUT up faster.  
 
 # **Further advice**
 
