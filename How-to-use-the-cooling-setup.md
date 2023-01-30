@@ -42,8 +42,12 @@ After the software is installed properly you can start the online monitor with `
 To restart the cooling or to type in a new target temperature you have to restart the programm.
 
 # **Stopping the cooling**
-you can stop the cooling by setting a high target temperature. You can also power the electrical valve off or close the 50 LPM valve. To avoid short circuits you have to open the 10 LPM valve for drying the cooling box while the cooling stopped. This will also help to heat the DUT up faster.  
+you can stop the cooling by setting a high target temperature. You can also turn off the electrical valve or close the 50 LPM valve. To avoid short circuits you have to open the 10 LPM valve for drying the cooling box while the cooling stopped. This will also help to heat the DUT up faster.  
 
 # **Further advice**
+When the cooling setup is used for a longer period it is possible to face problems with the temperature of the nitrogen. The reason for that is a insulating layer of ice that forms around the tubes inside the cooling reservoir. To solve this problem you have to stab into the ice and mix it. In addition you could get rid of the old ice when you are refilling the box.
+
+To have a better measurement of the real temperature of the cooling reservoir the NTC sensor can be placed under the ice near the tube where the nitrogen is cooled in.
+
 
 
