@@ -35,7 +35,7 @@ Now it is important to seal the cooling box properly. For closing the cable entr
 On the one hand a good insulation is necessary to reduce the heating due to the entering of warm air. On the other hand you do not want to seal it too much so the nitrogen can escape after being heated up by the DUT.   
 
 
-<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="400" height="400">
+<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="400" height="500">
 
    
 # **Software**
