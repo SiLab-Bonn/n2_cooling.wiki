@@ -42,7 +42,7 @@ On the one hand a good insulation is necessary to reduce the heating due to the 
 <img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="500" height="650">
 
    
-# **Software**
+# **Software installation**
 
 
 # **Starting the cooling**
