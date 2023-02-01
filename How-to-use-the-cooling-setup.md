@@ -27,7 +27,7 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 
 7. Connect the Arduino and the electical valve to your PC via USB. Make sure that the Arduino uses port 0 and the electrical valve port 1. If this is not possible you can change the used USB ports in [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py).   
 
-<img src="https://user-images.githubusercontent.com/116551792/215999282-ec2a5266-11de-4799-b214-d4f30dfba93b.png" width="500" height="700">
+<img src="https://user-images.githubusercontent.com/116551792/215999282-ec2a5266-11de-4799-b214-d4f30dfba93b.png" width="500" height="750">
 
 
 # **Sealing the cooling box and placing the sensors**
@@ -39,7 +39,7 @@ On the one hand a good insulation is necessary to reduce the heating due to the 
 
 
 
-<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="500" height="700">
+<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="500" height="650">
 
    
 # **Software**
