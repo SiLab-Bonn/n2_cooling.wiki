@@ -6,7 +6,7 @@ The temperature and humidity of the cooling box and the temperature of the cooli
 
 The current temperature and humidity in the DUT box as well as the temperature of the dry ice supply is monitored, logged to a file and published via a socket to view it using the [online_monitor](https://github.com/SiLab-Bonn/online_monitor) package. 
 
-![PNG-Bild 25(1)](https://user-images.githubusercontent.com/116551792/214572883-500c9de2-159c-4d02-8244-05d3cb09b4d9.png)
+![PNG-Bild 25(1)](https://user-images.githubusercontent.com/116551792/214572883-500c9de2-159c-4d02-8244-05d3cb09b4d9.png){:height="36px" width="36px"}
 
 
 
