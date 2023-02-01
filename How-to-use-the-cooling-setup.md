@@ -6,8 +6,8 @@ The temperature and humidity of the cooling box and the temperature of the cooli
 
 The current temperature and humidity in the DUT box as well as the temperature of the dry ice supply is monitored, logged to a file and published via a socket to view it using the [online_monitor](https://github.com/SiLab-Bonn/online_monitor) package. 
 
+![PNG-Bild 25(1)](https://user-images.githubusercontent.com/116551792/214572883-500c9de2-159c-4d02-8244-05d3cb09b4d9.png)
 
-<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="150" height="280">
 
 
 # **Hardware**
@@ -34,8 +34,8 @@ Before sealing the cooling box you have to mount your DUT on the frame inside. T
 Now it is important to seal the cooling box properly. For closing the cable entry you can use Bostik gum. It is recommended to wrap a little piece of gum around every cable before stacking them in the cable entry. Remaining gaps can be sealed with more gum. To close gaps at the lid use gas tight tape and wrap it around the box.
 On the one hand a good insulation is necessary to reduce the heating due to the entering of warm air. On the other hand you do not want to seal it too much so the nitrogen can escape after being heated up by the DUT.   
 
-![PNG-Bild 30](https://user-images.githubusercontent.com/116551792/215993651-00992c75-3f81-4685-b44c-da71d74cab5d.png)
 
+<img src="https://user-images.githubusercontent.com/116551792/215994621-cbef4a6f-905c-4c98-964a-ef6dada6f98b.png" width="150" height="280">
 
    
 # **Software**
