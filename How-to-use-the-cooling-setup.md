@@ -44,7 +44,7 @@ On the one hand a good insulation is necessary to reduce the heating due to the 
 
    
 # **Software installation**
-
+For the software installation start by cloning the git repository with `git clone https://github.com/SiLab-Bonn/n2_cooling.git`. make sure that you have installed the packages in the [requirements.txt](https://github.com/SiLab-Bonn/n2_cooling). Next you have to flash the Arduino nano with the [firmware](https://github.com/SiLab-Bonn/n2_cooling/tree/master/firmware). For that you can use the [Arduino IDE](https://www.arduino.cc/en/software). After the firmware is flashed successfully and the packages are installed, you can start with the cooling.
 
 # **Starting the cooling**
 After the software is installed properly you can start the online monitor with `start_online_monitor` to have the cooling process visualized. Make sure that the 10 LPM valve ist closed and the 50 LPM is opened. For starting the cooling you have to execute [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py). Then you will be asked about your desired target temperature. The cooling should now reach the temperature automatically. If this does not work, try to seal the cooling box better or check the flowrate passing through the electrical valve (a maximum flowrate of 25 l/min is possible). 
