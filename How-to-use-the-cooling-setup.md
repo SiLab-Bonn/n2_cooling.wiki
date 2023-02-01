@@ -16,7 +16,7 @@ In the beginning the cooling setup has to be assembled. There are four main comp
 1. Connect the nitrogen supply to the metal frame with the manual valves by using the tubes. Choose the connection type according to the supply you are using. The supply should provide nitrogen for the 50 LPM and for one of the 10 LPM valves by using a T-piece. 
 
 2. Connect the 50 LPM valve to the electrical valve while the 10 LPM valve goes straight up to the cooling Box. It will be used for drying and heating up the DUT. Do not connect it to the gas distributor in the cooling box! This one is reserved for the cold nitrogen. Use the cable entry for the connection.
-<img src="https://user-images.githubusercontent.com/116551792/216009575-1ffbc1df-f5fe-4655-ba1a-c82318b59413.png" width="300" height="550">
+<img src="https://user-images.githubusercontent.com/116551792/216009575-1ffbc1df-f5fe-4655-ba1a-c82318b59413.png" width="300" height="650">
 
 3. Connect the electrical valve to the entrance of the cooling reservoir (ice box). The entrance is the tube without the insulation coating.
 
