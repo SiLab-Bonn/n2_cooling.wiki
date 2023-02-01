@@ -50,7 +50,7 @@ For the software installation start by cloning the git repository with `git clon
 After the software is installed properly you can start the online monitor with `start_online_monitor` to have the cooling process visualized. Make sure that the 10 LPM valve ist closed and the 50 LPM is opened. For starting the cooling you have to execute [cooling.py](https://github.com/SiLab-Bonn/n2_cooling/blob/master/n2_cooling/cooling.py). Then you will be asked about your desired target temperature. The cooling should now reach the temperature automatically. If this does not work, try to seal the cooling box better or check the flowrate passing through the electrical valve (a maximum flowrate of 25 l/min is possible). 
 To restart the cooling or to type in a new target temperature you have to restart the programm.
 
-<img src="https://user-images.githubusercontent.com/116551792/216049592-9fc91c33-69d2-4c27-a7a2-bee767b890e1.png" width="500" height="650">
+<img src="https://user-images.githubusercontent.com/116551792/216049592-9fc91c33-69d2-4c27-a7a2-bee767b890e1.png" width="200" height="350">
 
 # **Stopping the cooling**
 you can stop the cooling by setting a high target temperature. You can also turn off the electrical valve or close the 50 LPM valve. To avoid short circuits you have to open the 10 LPM valve for drying the cooling box while the cooling stopped. This will also help to heat the DUT up faster.  
